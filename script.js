@@ -46,10 +46,10 @@ function addItem() {
   div.innerHTML = `
     <div class="item-head"><span class="no"></span><button class="del" type="button">×</button></div>
     <div class="grid3">
-      <div class="full"><label>Nama barang</label><input class="nama" placeholder="Contoh: Dress"></div>
+      <div class="full"><label>Nama barang</label><input class="nama"></div>
       <div><label>Harga dari penjual</label><input class="hmodal" type="number" inputmode="numeric" placeholder="0"></div>
-      <div><label>Jumlah</label><input class="qty" type="number" inputmode="numeric" placeholder="1"></div>
-      <div class="full"><label>Harga jual ke pembeli</label><input class="jual" type="number" inputmode="numeric" placeholder="0"></div>
+      <div><label>Jumlah</label><input class="qty" type="number" inputmode="numeric" ></div>
+      <div class="full"><label>Harga jual ke pembeli</label><input class="jual" type="number" inputmode="numeric" ></div>
     </div>`;
   div.querySelectorAll('input').forEach(i => i.addEventListener('input', calc));
   div.querySelector('.del').addEventListener('click', () => { div.remove(); calc(); });
@@ -106,7 +106,7 @@ function strukHTML(d) {
     <div class="r"><span>Kebutuhan lain</span><span>- ${rp(d.lain)}</span></div>
     <hr>
     <div class="r big"><span>TOTAL BERSIH</span><span>${rp(d.final)}</span></div>
-    <hr><div class="c sub">Terima kasih ♥</div>`;
+    <hr><div class="c sub">Semoga di Hari berikutnya lebih ramai pembeli </div>`;
 }
 
 /* ---------- Simpan & catatan ---------- */
